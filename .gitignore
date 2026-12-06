@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+instance/
+.env
+.env.local
+.env.*.local
+node_modules/
+dist/
+models/*.keras
+models/*.pkl
+models/*.h5
+outputs/*
+data/raw/*.txt
+data/processed/*.csv
